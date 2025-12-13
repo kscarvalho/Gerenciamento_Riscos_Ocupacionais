@@ -50,7 +50,10 @@ document.addEventListener('DOMContentLoaded', () => {
       `;
     }
 
-    scoreText.innerHTML = `Sua pontuação: <strong>${score}</strong><br>${level}`;
+    scoreText.innerHTML = `<p>Sua pontuação:</p> 
+    <p><strong>${score}</strong></p>
+    <p>${level}</p>
+    `;
     rec.innerHTML = recommendations;
   }
 });
